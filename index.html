@@ -1,304 +1,74 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="it">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Pienometro – Prezzi carburanti in Italia</title>
-  <style>
-    :root {
-      --ink: #111827;
-      --muted: #6b7280;
-      --accent: #1a3566;
-      --accent-light: #2a4f8f;
-      --bg: #f9fafb;
-      --card: #ffffff;
-      --border: #e5e7eb;
-      --radius: 12px;
-    }
-
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-      background: var(--bg);
-      color: var(--ink);
-      line-height: 1.65;
-    }
-
-    /* Hero */
-    .hero {
-      background: linear-gradient(160deg, var(--accent) 0%, var(--accent-light) 100%);
-      color: #fff;
-      padding: 4rem 1.5rem 3rem;
-      text-align: center;
-    }
-
-    .app-icon {
-      width: 80px;
-      height: 80px;
-      background: rgba(255,255,255,0.15);
-      border-radius: 20px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 1.25rem;
-      backdrop-filter: blur(4px);
-    }
-
-    .app-icon svg {
-      width: 44px;
-      height: 44px;
-      fill: none;
-      stroke: #ffffff;
-      stroke-width: 2;
-      stroke-linecap: round;
-      stroke-linejoin: round;
-    }
-
-    .hero h1 {
-      font-size: 2.25rem;
-      font-weight: 800;
-      letter-spacing: -0.03em;
-    }
-
-    .hero p {
-      font-size: 1.05rem;
-      opacity: 0.85;
-      margin-top: 0.5rem;
-      max-width: 440px;
-      margin-left: auto;
-      margin-right: auto;
-    }
-
-    /* Container */
-    .container {
-      max-width: 680px;
-      margin: 0 auto;
-      padding: 2.5rem 1rem 4rem;
-    }
-
-    /* Section title */
-    .section-title {
-      font-size: 0.75rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--muted);
-      margin-bottom: 0.75rem;
-      margin-top: 2rem;
-    }
-
-    /* Feature grid */
-    .features {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 0.75rem;
-      margin-bottom: 2rem;
-    }
-
-    @media (max-width: 480px) {
-      .features { grid-template-columns: 1fr; }
-    }
-
-    .feature-card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 1.25rem;
-    }
-
-    .feature-icon {
-      font-size: 1.5rem;
-      margin-bottom: 0.5rem;
-    }
-
-    .feature-card h3 {
-      font-size: 0.95rem;
-      font-weight: 600;
-      margin-bottom: 0.25rem;
-    }
-
-    .feature-card p {
-      font-size: 0.85rem;
-      color: var(--muted);
-    }
-
-    /* FAQ */
-    .faq-item {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 1.25rem 1.5rem;
-      margin-bottom: 0.75rem;
-    }
-
-    .faq-item h3 {
-      font-size: 0.95rem;
-      font-weight: 600;
-      margin-bottom: 0.4rem;
-      color: var(--accent);
-    }
-
-    .faq-item p {
-      font-size: 0.9rem;
-      color: var(--ink);
-    }
-
-    /* Contact */
-    .contact-card {
-      background: var(--accent);
-      border-radius: var(--radius);
-      padding: 1.75rem;
-      text-align: center;
-      color: #fff;
-      margin-top: 2.5rem;
-    }
-
-    .contact-card h2 {
-      font-size: 1.1rem;
-      font-weight: 700;
-      margin-bottom: 0.5rem;
-    }
-
-    .contact-card p {
-      font-size: 0.9rem;
-      opacity: 0.85;
-      margin-bottom: 1rem;
-    }
-
-    .btn {
-      display: inline-block;
-      background: #fff;
-      color: var(--accent);
-      font-weight: 600;
-      font-size: 0.9rem;
-      padding: 0.6rem 1.4rem;
-      border-radius: 8px;
-      text-decoration: none;
-    }
-
-    .btn:hover { opacity: 0.9; }
-
-    /* Nav links */
-    .nav-links {
-      display: flex;
-      justify-content: center;
-      gap: 1.5rem;
-      margin-top: 2rem;
-      font-size: 0.85rem;
-    }
-
-    .nav-links a {
-      color: var(--muted);
-      text-decoration: none;
-    }
-
-    .nav-links a:hover {
-      color: var(--accent);
-      text-decoration: underline;
-    }
-
-    footer {
-      text-align: center;
-      color: var(--muted);
-      font-size: 0.8rem;
-      margin-top: 2rem;
-    }
-
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --ink: #f3f4f6;
-        --muted: #9ca3af;
-        --bg: #111827;
-        --card: #1f2937;
-        --border: #374151;
-      }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Supporto Pienometro</title>
+<meta name="description" content="Trova i prezzi più bassi nei distributori vicino a te, in tutta Italia. Domande frequenti e contatti.">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="icon.png" type="image/png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-  <div class="hero">
-    <div class="app-icon">
-      <svg viewBox="0 0 24 24">
-        <path d="M3 22V6a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"/>
-        <path d="M3 11h12"/>
-        <path d="M15 6h1a2 2 0 0 1 2 2v3a2 2 0 0 0 2 2h0v7a2 2 0 0 1-2 2h0a2 2 0 0 1-2-2v-5"/>
-        <rect x="5" y="7" width="4" height="3" rx="1"/>
-      </svg>
-    </div>
-    <h1>Pienometro</h1>
-    <p>Trova i prezzi più bassi nei distributori vicino a te, in tutta Italia.</p>
+<a class="skip" href="#main">Vai al contenuto</a>
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="logo" href="index.html"><img src="icon.png" alt="" width="28" height="28"><span>Pienometro</span></a>
+    <nav aria-label="Menu">
+      <ul>
+        <li><a href="index.html" aria-current="page">Supporto</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+      </ul>
+    </nav>
   </div>
-
-  <div class="container">
-
-    <p class="section-title">Funzionalità</p>
-    <div class="features">
-      <div class="feature-card">
-        <div class="feature-icon">⛽</div>
-        <h3>Tutti i carburanti</h3>
-        <p>Benzina, diesel, GPL e metano in un'unica app.</p>
-      </div>
-      <div class="feature-card">
-        <div class="feature-icon">📍</div>
-        <h3>Stazioni vicino a te</h3>
-        <p>Prezzi sulla mappa, con il più economico della zona in evidenza.</p>
-      </div>
-      <div class="feature-card">
-        <div class="feature-icon">⭐</div>
-        <h3>Preferiti</h3>
-        <p>Salva i tuoi distributori di fiducia e ordinali per prezzo o distanza.</p>
-      </div>
-      <div class="feature-card">
-        <div class="feature-icon">🏛️</div>
-        <h3>Dati ufficiali MIMIT</h3>
-        <p>Prezzi aggiornati ogni giorno dal Ministero.</p>
-      </div>
-    </div>
-
-    <p class="section-title">Domande frequenti</p>
-
-    <div class="faq-item">
-      <h3>Da dove vengono i prezzi?</h3>
-      <p>Pienometro usa i dati ufficiali del Ministero delle Imprese e del Made in Italy (MIMIT), comunicati dai gestori degli impianti. Pienometro è un'app indipendente, non affiliata al Ministero.</p>
-    </div>
-
-    <div class="faq-item">
-      <h3>I prezzi sono in tempo reale?</h3>
-      <p>No. Il Ministero pubblica i dati una volta al giorno, alle 8:00. Il prezzo alla pompa può essere cambiato nel frattempo: verificalo sempre sul posto.</p>
-    </div>
-
-    <div class="faq-item">
-      <h3>L'app funziona offline?</h3>
-      <p>Sì. Pienometro conserva una copia locale dei dati sul tuo dispositivo. Se sei senza connessione, continui a vedere gli ultimi prezzi scaricati.</p>
-    </div>
-
-    <div class="faq-item">
-      <h3>Pienometro raccoglie i miei dati?</h3>
-      <p>No. La posizione è facoltativa e serve a mostrare le stazioni vicine: non la riceviamo e non la conserviamo. Non raccogliamo nessun dato personale.</p>
-    </div>
-
-    <div class="faq-item">
-      <h3>Come segnalo un prezzo errato?</h3>
-      <p>I prezzi provengono dal database MIMIT e non sono modificabili da noi. Se un prezzo è errato, il gestore del distributore è tenuto ad aggiornarlo sul portale MIMIT.</p>
-    </div>
-
-    <div class="contact-card">
-      <h2>Hai bisogno di aiuto?</h2>
-      <p>Scrivici per qualsiasi problema o domanda sull'app.</p>
-      <a class="btn" href="mailto:crisa@libero.it">Contattaci</a>
-    </div>
-
-    <div class="nav-links">
-      <a href="privacy.html">Privacy Policy</a>
-    </div>
-
-    <footer>
-      <p>Pienometro &copy; 2026 &nbsp;·&nbsp; Tutti i diritti riservati</p>
-    </footer>
-
+</header>
+<main id="main">
+<section class="page-hero">
+  <div class="wrap narrow center">
+    <img class="app-icon" src="icon.png" alt="Icona di Pienometro" width="88" height="88">
+    <h1 class="title">Supporto Pienometro</h1>
+    <p class="lead">Trova i prezzi più bassi nei distributori vicino a te, in tutta Italia.</p>
   </div>
-
+</section>
+<section class="section section-tight-top">
+  <div class="wrap narrow">
+    <h2 class="title-sm">Domande frequenti</h2>
+    <div class="faq-list">
+      <details class="faq" open><summary>Da dove vengono i prezzi?<i></i></summary><div class="faq-a"><p>Pienometro usa i dati ufficiali del Ministero delle Imprese e del Made in Italy (MIMIT), comunicati dai gestori degli impianti. Pienometro è un'app indipendente, non affiliata al Ministero.</p></div></details>
+      <details class="faq"><summary>I prezzi sono in tempo reale?<i></i></summary><div class="faq-a"><p>No. Il Ministero pubblica i dati una volta al giorno, alle 8:00. Il prezzo alla pompa può essere cambiato nel frattempo: verificalo sempre sul posto.</p></div></details>
+      <details class="faq"><summary>L'app funziona offline?<i></i></summary><div class="faq-a"><p>Sì. Pienometro conserva una copia locale dei dati sul tuo dispositivo. Se sei senza connessione, continui a vedere gli ultimi prezzi scaricati.</p></div></details>
+      <details class="faq"><summary>Pienometro raccoglie i miei dati?<i></i></summary><div class="faq-a"><p>No. La posizione è facoltativa e serve a mostrare le stazioni vicine: non la riceviamo e non la conserviamo. Non raccogliamo nessun dato personale.</p></div></details>
+      <details class="faq"><summary>Come segnalo un prezzo errato?<i></i></summary><div class="faq-a"><p>I prezzi provengono dal database MIMIT e non sono modificabili da noi. Se un prezzo è errato, il gestore del distributore è tenuto ad aggiornarlo sul portale MIMIT.</p></div></details>
+    </div>
+  </div>
+</section>
+<section class="section section-alt">
+  <div class="wrap narrow">
+    <h2 class="title-sm">Funzionalità</h2>
+    <div class="feature-grid">
+      <div class="feature"><span class="feature-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6.2 6.6 6.2 11.2a6.2 6.2 0 0 1-12.4 0C5.8 9.6 12 3 12 3z"/><path d="M9 14.5a3 3 0 0 0 3 3"/></svg></span><h3>Tutti i carburanti</h3><p>Benzina, diesel, GPL e metano in un'unica app.</p></div>
+      <div class="feature"><span class="feature-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21.5s-7-6.1-7-11.7a7 7 0 0 1 14 0c0 5.6-7 11.7-7 11.7z"/><circle cx="12" cy="9.8" r="2.6"/></svg></span><h3>Stazioni vicino a te</h3><p>Prezzi sulla mappa, con il più economico della zona in evidenza.</p></div>
+      <div class="feature"><span class="feature-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.3s-7.5-4.6-7.5-10.4A4.2 4.2 0 0 1 12 7.2a4.2 4.2 0 0 1 7.5 2.7c0 5.8-7.5 10.4-7.5 10.4z"/></svg></span><h3>Preferiti</h3><p>Salva i tuoi distributori di fiducia e ordinali per prezzo o distanza.</p></div>
+      <div class="feature"><span class="feature-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><h3>Dati ufficiali MIMIT</h3><p>Prezzi aggiornati ogni giorno dal Ministero.</p></div>
+    </div>
+  </div>
+</section>
+<section class="section contact" id="contatto">
+  <div class="wrap narrow center">
+    <h2 class="title-sm">Hai bisogno di aiuto?</h2>
+    <p class="lead">Scrivici per qualsiasi problema o domanda sull'app.</p>
+    <a class="btn btn-primary" href="mailto:crisa@libero.it"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.6"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>Contattaci</a>
+    <p class="muted small mail">crisa@libero.it</p>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <p>Pienometro © 2026. Tutti i diritti riservati.</p>
+    <p><a href="privacy.html">Informativa sulla privacy</a></p>
+  </div>
+</footer>
 </body>
 </html>
