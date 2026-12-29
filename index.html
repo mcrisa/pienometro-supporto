@@ -3,71 +3,141 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Supporto Pienometro</title>
-<meta name="description" content="Trova i prezzi più bassi nei distributori vicino a te, in tutta Italia. Domande frequenti e contatti.">
+<title>Pienometro: il pieno al prezzo giusto, sempre</title>
+<meta name="description" content="I prezzi di benzina, diesel, GPL e metano dei distributori vicino a te, dai dati ufficiali del Ministero.">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pienometro: il pieno al prezzo giusto, sempre">
+<meta property="og:description" content="I prezzi di benzina, diesel, GPL e metano dei distributori vicino a te, dai dati ufficiali del Ministero.">
+<meta property="og:locale" content="it_IT">
 <link rel="icon" href="icon.png" type="image/png">
 <link rel="apple-touch-icon" href="icon.png">
 <link rel="stylesheet" href="style.css">
+<script src="main.js" defer></script>
 </head>
-<body>
+<body class="page-app">
 <a class="skip" href="#main">Vai al contenuto</a>
-<header class="nav">
+<header class="nav" id="top">
   <div class="wrap nav-inner">
-    <a class="logo" href="index.html"><img src="icon.png" alt="" width="28" height="28"><span>Pienometro</span></a>
-    <nav aria-label="Menu">
+    <a class="logo" href="#top" aria-label="Pienometro, pagina iniziale"><img class="logo-mark is-img" src="icon.png" alt="" width="28" height="28"><span>Pienometro</span></a>
+    <nav class="nav-menu" aria-label="Menu">
       <ul>
-        <li><a href="index.html" aria-current="page">Supporto</a></li>
+        <li class="nav-wide"><a href="#funzioni">Funzionalità</a></li>
+        <li><a href="#supporto">Supporto</a></li>
         <li><a href="privacy.html">Privacy</a></li>
       </ul>
     </nav>
   </div>
 </header>
 <main id="main">
-<section class="page-hero">
-  <div class="wrap narrow center">
-    <img class="app-icon" src="icon.png" alt="Icona di Pienometro" width="88" height="88">
-    <h1 class="title">Supporto Pienometro</h1>
-    <p class="lead">Trova i prezzi più bassi nei distributori vicino a te, in tutta Italia.</p>
+<section class="app-hero">
+  <div class="wrap">
+    <div class="hero-anim"><img class="app-icon app-icon-xl is-img" src="icon.png" alt="Icona di Pienometro" width="120" height="120"></div>
+    <p class="eyebrow eyebrow-tint hero-anim d1">Prezzi dei carburanti</p>
+    <h1 class="display hero-anim d1">Pienometro</h1>
+    <p class="app-tagline hero-anim d2">Il pieno al prezzo giusto, sempre.</p>
+    <div class="app-hero-actions hero-anim d3"><a class="btn btn-tint" href="#supporto"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.6"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>Supporto</a></div>
+    <p class="hero-note">Pienometro è in arrivo su App Store.</p>
+    <ul class="platform-list hero-anim d3"><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6.5" y="2" width="11" height="20" rx="2.8"/><path d="M10.5 4.8h3"/></svg>iPhone</li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2.5" width="16" height="19" rx="2.6"/><path d="M10.8 18.5h2.4"/></svg>iPad</li></ul>
+  </div>
+  <div class="wrap">
+    <div class="app-stage hero-anim d4" role="img" aria-label="Illustrazione di Pienometro su iPad e iPhone: mappa con i prezzi dei distributori e la stazione più economica in evidenza"><div class="glow"></div><div class="device ipad app-ipad" aria-hidden="true"><div class="screen"><div class="scr scr-fuel"><div class="sb"><span class="sb-time">9:41<span class="sb-date">Sab 28 nov</span></span><span class="sb-icons"><svg viewBox="0 0 64 12" aria-hidden="true"><g fill="currentColor"><rect x="0" y="8" width="3" height="4" rx=".8"/><rect x="4.5" y="6" width="3" height="6" rx=".8"/><rect x="9" y="3.5" width="3" height="8.5" rx=".8"/><rect x="13.5" y="1" width="3" height="11" rx=".8"/><path d="M29 3.2a9.6 9.6 0 0 1 13 0l-1.4 1.5a7.6 7.6 0 0 0-10.2 0zM31.6 6a6 6 0 0 1 7.8 0l-1.4 1.5a4 4 0 0 0-5 0zM35.5 11.5l-2-2.1a2.8 2.8 0 0 1 4 0z"/><rect x="46" y="1.2" width="15.5" height="9.6" rx="2.6" fill="none" stroke="currentColor" opacity=".45"/><rect x="47.6" y="2.8" width="12.3" height="6.4" rx="1.4"/><path d="M62.6 4.4v3.2a1.6 1.6 0 0 0 0-3.2z" opacity=".45"/></g></svg></span></div><div class="scr-body"><div class="scr-head"><span class="scr-label">Roma · 43 stazioni nell'area</span><span class="scr-title">Benzina</span></div>
+<div class="scr-visual v-fuel">
+  <svg class="v-map" viewBox="0 0 300 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <rect width="300" height="220" fill="var(--f-map)"/>
+    <path d="M190 20h70v60h-70zM20 160h70v50H20z" fill="var(--f-park)"/>
+    <path d="M-10 128C60 112 100 150 160 132S250 100 310 118" fill="none" stroke="var(--f-river)" stroke-width="10"/>
+    <g fill="none"><path d="M0 70H300M0 150H300M60 0V220M170 0V220M250 0V220M0 30 300 110" stroke="var(--f-street)" stroke-width="9"/><path d="M0 105H300M110 0V220M215 0V220" stroke="var(--f-street)" stroke-width="4"/></g>
+    <circle cx="120" cy="165" r="16" fill="rgba(0,0,0,.12)"/><circle cx="120" cy="165" r="6" fill="var(--f-me)" stroke="var(--f-map)" stroke-width="2.5"/>
+  </svg>
+  <span class="fpin g" style="left:38%;top:64%"><i></i>1,629</span><span class="fpin a" style="left:66%;top:46%"><i></i>1,702</span><span class="fpin a" style="left:78%;top:80%"><i></i>1,714</span><span class="fpin r" style="left:16%;top:74%"><i></i>1,792</span><span class="fpin a" style="left:22%;top:36%"><i></i>1,749</span>
+  <div class="f-banner"><span class="f-brand">Q8</span><span class="f-txt"><b>Più economico</b><em>Q8 · 800 m</em></span><span class="f-price">€1,629</span></div>
+</div><div class="scr-tiles"><div class="tile"><span class="t-label">Q8 · 0,8 km</span><span class="t-val">€1,629</span></div><div class="tile"><span class="t-label">Eni · 1,2 km</span><span class="t-val">€1,702</span></div><div class="tile"><span class="t-label">Esso · 1,9 km</span><span class="t-val">€1,714</span></div><div class="tile"><span class="t-label">IP · 2,4 km</span><span class="t-val">€1,792</span></div></div></div><span class="home-ind"></span></div></div><span class="cam"></span></div><div class="device iphone app-iphone" aria-hidden="true"><div class="screen"><div class="scr scr-fuel"><div class="sb"><span class="sb-time">9:41</span><span class="sb-icons"><svg viewBox="0 0 64 12" aria-hidden="true"><g fill="currentColor"><rect x="0" y="8" width="3" height="4" rx=".8"/><rect x="4.5" y="6" width="3" height="6" rx=".8"/><rect x="9" y="3.5" width="3" height="8.5" rx=".8"/><rect x="13.5" y="1" width="3" height="11" rx=".8"/><path d="M29 3.2a9.6 9.6 0 0 1 13 0l-1.4 1.5a7.6 7.6 0 0 0-10.2 0zM31.6 6a6 6 0 0 1 7.8 0l-1.4 1.5a4 4 0 0 0-5 0zM35.5 11.5l-2-2.1a2.8 2.8 0 0 1 4 0z"/><rect x="46" y="1.2" width="15.5" height="9.6" rx="2.6" fill="none" stroke="currentColor" opacity=".45"/><rect x="47.6" y="2.8" width="12.3" height="6.4" rx="1.4"/><path d="M62.6 4.4v3.2a1.6 1.6 0 0 0 0-3.2z" opacity=".45"/></g></svg></span></div><div class="scr-body"><div class="scr-head"><span class="scr-label">Roma · 43 stazioni nell'area</span><span class="scr-title">Benzina</span></div>
+<div class="scr-visual v-fuel">
+  <svg class="v-map" viewBox="0 0 300 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <rect width="300" height="220" fill="var(--f-map)"/>
+    <path d="M190 20h70v60h-70zM20 160h70v50H20z" fill="var(--f-park)"/>
+    <path d="M-10 128C60 112 100 150 160 132S250 100 310 118" fill="none" stroke="var(--f-river)" stroke-width="10"/>
+    <g fill="none"><path d="M0 70H300M0 150H300M60 0V220M170 0V220M250 0V220M0 30 300 110" stroke="var(--f-street)" stroke-width="9"/><path d="M0 105H300M110 0V220M215 0V220" stroke="var(--f-street)" stroke-width="4"/></g>
+    <circle cx="120" cy="165" r="16" fill="rgba(0,0,0,.12)"/><circle cx="120" cy="165" r="6" fill="var(--f-me)" stroke="var(--f-map)" stroke-width="2.5"/>
+  </svg>
+  <span class="fpin g" style="left:38%;top:64%"><i></i>1,629</span><span class="fpin a" style="left:66%;top:46%"><i></i>1,702</span><span class="fpin a" style="left:78%;top:80%"><i></i>1,714</span><span class="fpin r" style="left:16%;top:74%"><i></i>1,792</span><span class="fpin a" style="left:22%;top:36%"><i></i>1,749</span>
+  <div class="f-banner"><span class="f-brand">Q8</span><span class="f-txt"><b>Più economico</b><em>Q8 · 800 m</em></span><span class="f-price">€1,629</span></div>
+</div><div class="scr-tiles"><div class="tile"><span class="t-label">Q8 · 0,8 km</span><span class="t-val">€1,629</span></div><div class="tile"><span class="t-label">Eni · 1,2 km</span><span class="t-val">€1,702</span></div><div class="tile"><span class="t-label">Esso · 1,9 km</span><span class="t-val">€1,714</span></div><div class="tile"><span class="t-label">IP · 2,4 km</span><span class="t-val">€1,792</span></div></div></div><span class="home-ind"></span></div></div><span class="island"></span></div></div>
   </div>
 </section>
+
 <section class="section section-tight-top">
   <div class="wrap narrow">
-    <h2 class="title-sm">Domande frequenti</h2>
+    <p class="statement rv">Pienometro mostra su una mappa i prezzi dei carburanti dei distributori italiani, usando i dati ufficiali del Ministero delle Imprese e del Made in Italy. A colpo d'occhio vedi dove conviene fare il pieno, con il distributore più economico della zona sempre in evidenza.</p>
+  </div>
+</section>
+
+<section class="section section-alt" id="funzioni">
+  <div class="wrap">
+    <div class="section-head center rv"><p class="eyebrow">Funzionalità</p><h2 class="title">Tutto quello che serve. Niente di superfluo.</h2></div>
+    <div class="feature-grid">
+      <div class="feature rv"><span class="feature-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4 3 6.2v13.8L9 18l6 2 6-2.2V4l-6 2.2L9 4z"/><path d="M9 4v14M15 6.2V20"/></svg></span><h3>Mappa dei prezzi</h3><p>Ogni distributore con il marchio e il prezzo, colorato in verde, ambra o rosso rispetto alla media della zona.</p></div>
+      <div class="feature rv"><span class="feature-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4.5 13.5H11L10 22l8.5-11.5H12L13 2z"/></svg></span><h3>Il più economico in evidenza</h3><p>Una barra mostra sempre la stazione più conveniente dell'area. Un tocco e vedi tutti i suoi prezzi.</p></div>
+      <div class="feature rv"><span class="feature-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6.2 6.6 6.2 11.2a6.2 6.2 0 0 1-12.4 0C5.8 9.6 12 3 12 3z"/><path d="M9 14.5a3 3 0 0 0 3 3"/></svg></span><h3>Tutti i carburanti</h3><p>Benzina, diesel, GPL e metano: scegli il tuo e la mappa si aggiorna.</p></div>
+      <div class="feature rv"><span class="feature-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21.5s-7-6.1-7-11.7a7 7 0 0 1 14 0c0 5.6-7 11.7-7 11.7z"/><circle cx="12" cy="9.8" r="2.6"/></svg></span><h3>Vicino a te</h3><p>La distanza da ogni distributore, la differenza rispetto alla media della zona e le indicazioni con Mappe di Apple.</p></div>
+      <div class="feature rv"><span class="feature-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6.5h11M9 12h11M9 17.5h11"/><circle cx="4.8" cy="6.5" r="1"/><circle cx="4.8" cy="12" r="1"/><circle cx="4.8" cy="17.5" r="1"/></svg></span><h3>Preferiti</h3><p>Salva i tuoi distributori di fiducia e ordinali per prezzo o distanza.</p></div>
+      <div class="feature rv"><span class="feature-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5v11M7.5 10.5 12 15l4.5-4.5M5 20.5h14"/></svg></span><h3>Anche offline</h3><p>Una copia dei dati resta sul dispositivo: senza rete vedi gli ultimi prezzi scaricati.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap details">
+    <div class="details-main rv">
+      <h2 class="title-sm">Dettagli</h2>
+      <dl class="detail-list">
+        <div><dt>Categoria</dt><dd>Prezzi dei carburanti</dd></div>
+        <div><dt>Dispositivi</dt><dd>iPhone, iPad</dd></div>
+        <div><dt>Compatibilità</dt><dd>iOS 18.4 · iPadOS 18.4</dd></div>
+        <div><dt>Lingue</dt><dd>Italiano</dd></div>
+        <div><dt>Prezzo</dt><dd>Gratis</dd></div>
+        <div><dt>Stato</dt><dd>In arrivo</dd></div>
+      </dl>
+    </div>
+    <div class="details-side">
+      <a class="help-card rv" href="mailto:crisa@libero.it">
+        <span class="help-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.6"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></span>
+        <span><b>Scrivici</b><small>crisa@libero.it</small></span><svg class="ico chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9.5 6 6 6-6 6"/></svg>
+      </a>
+      <a class="help-card rv" href="privacy.html">
+        <span class="help-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10.5" rx="2.4"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg></span>
+        <span><b>Privacy policy</b><small>Nessun dato raccolto</small></span><svg class="ico chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9.5 6 6 6-6 6"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="supporto">
+  <div class="wrap narrow">
+    <div class="section-head center rv"><p class="eyebrow">Supporto</p><h2 class="title">Domande frequenti</h2></div>
     <div class="faq-list">
-      <details class="faq" open><summary>Da dove vengono i prezzi?<i></i></summary><div class="faq-a"><p>Pienometro usa i dati ufficiali del Ministero delle Imprese e del Made in Italy (MIMIT), comunicati dai gestori degli impianti. Pienometro è un'app indipendente, non affiliata al Ministero.</p></div></details>
+      <details class="faq"><summary>Da dove vengono i prezzi?<i></i></summary><div class="faq-a"><p>Pienometro usa i dati ufficiali del Ministero delle Imprese e del Made in Italy (MIMIT), comunicati dai gestori degli impianti. Pienometro è un'app indipendente, non affiliata al Ministero.</p></div></details>
       <details class="faq"><summary>I prezzi sono in tempo reale?<i></i></summary><div class="faq-a"><p>No. Il Ministero pubblica i dati una volta al giorno, alle 8:00. Il prezzo alla pompa può essere cambiato nel frattempo: verificalo sempre sul posto.</p></div></details>
       <details class="faq"><summary>L'app funziona offline?<i></i></summary><div class="faq-a"><p>Sì. Pienometro conserva una copia locale dei dati sul tuo dispositivo. Se sei senza connessione, continui a vedere gli ultimi prezzi scaricati.</p></div></details>
       <details class="faq"><summary>Pienometro raccoglie i miei dati?<i></i></summary><div class="faq-a"><p>No. La posizione è facoltativa e serve a mostrare le stazioni vicine: non la riceviamo e non la conserviamo. Non raccogliamo nessun dato personale.</p></div></details>
       <details class="faq"><summary>Come segnalo un prezzo errato?<i></i></summary><div class="faq-a"><p>I prezzi provengono dal database MIMIT e non sono modificabili da noi. Se un prezzo è errato, il gestore del distributore è tenuto ad aggiornarlo sul portale MIMIT.</p></div></details>
     </div>
-  </div>
-</section>
-<section class="section section-alt">
-  <div class="wrap narrow">
-    <h2 class="title-sm">Funzionalità</h2>
-    <div class="feature-grid">
-      <div class="feature"><span class="feature-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6.2 6.6 6.2 11.2a6.2 6.2 0 0 1-12.4 0C5.8 9.6 12 3 12 3z"/><path d="M9 14.5a3 3 0 0 0 3 3"/></svg></span><h3>Tutti i carburanti</h3><p>Benzina, diesel, GPL e metano in un'unica app.</p></div>
-      <div class="feature"><span class="feature-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21.5s-7-6.1-7-11.7a7 7 0 0 1 14 0c0 5.6-7 11.7-7 11.7z"/><circle cx="12" cy="9.8" r="2.6"/></svg></span><h3>Stazioni vicino a te</h3><p>Prezzi sulla mappa, con il più economico della zona in evidenza.</p></div>
-      <div class="feature"><span class="feature-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.3s-7.5-4.6-7.5-10.4A4.2 4.2 0 0 1 12 7.2a4.2 4.2 0 0 1 7.5 2.7c0 5.8-7.5 10.4-7.5 10.4z"/></svg></span><h3>Preferiti</h3><p>Salva i tuoi distributori di fiducia e ordinali per prezzo o distanza.</p></div>
-      <div class="feature"><span class="feature-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><h3>Dati ufficiali MIMIT</h3><p>Prezzi aggiornati ogni giorno dal Ministero.</p></div>
+    <div class="support-contact center">
+      <h3 class="title-sm">Hai bisogno di aiuto?</h3>
+      <p class="muted">Scrivici per qualsiasi problema o domanda sull'app. Indica il modello del dispositivo e la versione di iOS.</p>
+      <a class="btn btn-tint" href="mailto:crisa@libero.it"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.6"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>Contattaci</a>
+      <p class="muted small">crisa@libero.it</p>
     </div>
-  </div>
-</section>
-<section class="section contact" id="contatto">
-  <div class="wrap narrow center">
-    <h2 class="title-sm">Hai bisogno di aiuto?</h2>
-    <p class="lead">Scrivici per qualsiasi problema o domanda sull'app.</p>
-    <a class="btn btn-primary" href="mailto:crisa@libero.it"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.6"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>Contattaci</a>
-    <p class="muted small mail">crisa@libero.it</p>
   </div>
 </section>
 </main>
 <footer class="footer">
-  <div class="wrap">
-    <p>Pienometro © 2026. Tutti i diritti riservati.</p>
-    <p><a href="privacy.html">Informativa sulla privacy</a></p>
+  <div class="wrap footer-bottom">
+    <p>© 2026 Pienometro. Tutti i diritti riservati.</p>
+    <p class="footer-tm">Apple, iPhone, iPad e App Store sono marchi di Apple Inc.</p>
+    <p><a href="#supporto">Supporto</a> · <a href="privacy.html">Privacy</a></p>
   </div>
 </footer>
 </body>
