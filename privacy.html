@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – Pienometro</title>
+  <style>
+    :root {
+      --ink: #111827;
+      --muted: #6b7280;
+      --accent: #1a3566;
+      --bg: #f9fafb;
+      --card: #ffffff;
+      --border: #e5e7eb;
+      --radius: 12px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      padding: 2rem 1rem 4rem;
+    }
+
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 2.5rem;
+    }
+
+    .app-icon {
+      width: 72px;
+      height: 72px;
+      background: var(--accent);
+      border-radius: 16px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1rem;
+    }
+
+    .app-icon svg {
+      width: 40px;
+      height: 40px;
+      fill: none;
+      stroke: #ffffff;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    h1 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-top: 0.25rem;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      margin-bottom: 1.25rem;
+    }
+
+    h2 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    h2 .icon {
+      font-size: 1.1rem;
+    }
+
+    p {
+      font-size: 0.95rem;
+      color: var(--ink);
+      margin-bottom: 0.6rem;
+    }
+
+    p:last-child { margin-bottom: 0; }
+
+    ul {
+      padding-left: 1.2rem;
+      font-size: 0.95rem;
+      color: var(--ink);
+    }
+
+    ul li { margin-bottom: 0.4rem; }
+
+    .highlight {
+      background: #eef2ff;
+      border-left: 3px solid var(--accent);
+      padding: 0.75rem 1rem;
+      border-radius: 0 8px 8px 0;
+      font-size: 0.9rem;
+      color: var(--accent);
+      margin-top: 0.75rem;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover { text-decoration: underline; }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.8rem;
+      margin-top: 2.5rem;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #f3f4f6;
+        --muted: #9ca3af;
+        --accent: #7b9fd4;
+        --bg: #111827;
+        --card: #1f2937;
+        --border: #374151;
+      }
+      .highlight {
+        background: #1e2a40;
+        color: #7b9fd4;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <header>
+      <div class="app-icon">
+        <!-- Fuel pump icon -->
+        <svg viewBox="0 0 24 24">
+          <path d="M3 22V6a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"/>
+          <path d="M3 11h12"/>
+          <path d="M15 6h1a2 2 0 0 1 2 2v3a2 2 0 0 0 2 2h0v7a2 2 0 0 1-2 2h0a2 2 0 0 1-2-2v-5"/>
+          <rect x="5" y="7" width="4" height="3" rx="1"/>
+        </svg>
+      </div>
+      <h1>Privacy Policy</h1>
+      <p class="subtitle">Pienometro &nbsp;·&nbsp; Ultimo aggiornamento: 29 dicembre 2026</p>
+    </header>
+
+    <div class="card">
+      <h2><span class="icon">📋</span> Panoramica</h2>
+      <p>Pienometro è un'app che mostra i prezzi dei carburanti in Italia usando i dati pubblici del Ministero delle Imprese e del Made in Italy (MIMIT). La tua privacy è una priorità: <strong>Pienometro non raccoglie, non archivia e non trasmette dati personali</strong>.</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="icon">📍</span> Posizione</h2>
+      <p>Pienometro può chiederti l'accesso alla posizione, mentre usi l'app, per centrare la mappa e calcolare la distanza dai distributori. Il permesso è facoltativo.</p>
+      <ul>
+        <li>L'app usa la posizione <strong>sul tuo dispositivo</strong>.</li>
+        <li>Non la riceviamo e non la conserviamo. Le mappe sono fornite da Apple (vedi Connessioni di rete).</li>
+        <li>Puoi revocare il permesso in qualsiasi momento da <em>Impostazioni → Privacy e sicurezza → Servizi di localizzazione → Pienometro</em>.</li>
+      </ul>
+      <div class="highlight">Se neghi l'accesso alla posizione, l'app continua a funzionare usando Milano come posizione predefinita.</div>
+    </div>
+
+    <div class="card">
+      <h2><span class="icon">🔥</span> Dati carburanti</h2>
+      <p>I prezzi e le informazioni sui distributori provengono dai CSV pubblici del MIMIT, aggiornati ogni giorno. Questi dati sono scaricati direttamente dal sito istituzionale e non passano per server propri di Pienometro.</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="icon">💾</span> Dati salvati sul dispositivo</h2>
+      <p>Pienometro salva localmente sul tuo dispositivo:</p>
+      <ul>
+        <li><strong>Preferiti</strong>: le stazioni che aggiungi ai preferiti.</li>
+        <li><strong>Preferenze</strong>: carburante predefinito, raggio di ricerca, stile mappa.</li>
+        <li><strong>Cache dati</strong>: una copia locale dei dati MIMIT per il funzionamento offline.</li>
+      </ul>
+      <p>Le sole <strong>preferenze</strong> sono sincronizzate tra i tuoi dispositivi Apple tramite il tuo account iCloud. Preferiti e cache restano sul dispositivo. Noi non abbiamo accesso a questi dati.</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="icon">📡</span> Connessioni di rete</h2>
+      <p>L'app si connette a:</p>
+      <ul>
+        <li><code>www.mimit.gov.it</code>: per scaricare i CSV aggiornati dei prezzi carburanti. Nessun dato personale è incluso in queste richieste.</li>
+        <li><strong>Servizi Apple</strong> (Mappe e iCloud): per mostrare le mappe, cercare città e indirizzi, aprire le indicazioni e sincronizzare le preferenze. Si applica l'<a href="https://www.apple.com/it/legal/privacy/">informativa sulla privacy di Apple</a>.</li>
+      </ul>
+      <p>L'app non contiene pubblicità, strumenti di analisi o tracciamento.</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="icon">🧒</span> Minori</h2>
+      <p>Pienometro non raccoglie dati da minori di 13 anni né è rivolta a tale fascia d'età.</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="icon">✉️</span> Contatti</h2>
+      <p>Per domande sulla privacy o per esercitare i tuoi diritti ai sensi del GDPR, scrivici a:</p>
+      <p><a href="mailto:crisa@libero.it">crisa@libero.it</a></p>
+    </div>
+
+    <footer>
+      <p>Pienometro &copy; 2026 &nbsp;·&nbsp; Tutti i diritti riservati</p>
+    </footer>
+
+  </div>
+</body>
+</html>
